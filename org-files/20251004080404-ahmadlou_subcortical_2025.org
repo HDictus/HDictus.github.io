@@ -3,6 +3,8 @@
 :END:
 #+title: ahmadlou-subcortical-2025
 
+https://www.nature.com/articles/s41586-025-08672-1
+
 Ahmadlou et al used optogenetic techniques to investigate the effects of activating different cell population in the [[id:0a17a48d-7a6c-4e07-b42e-8ae786f3d2f9][median-raphe-nucleus]] on behavior.
 
 VGAT+, Vglut2+ and SERT+/VGlut3+ neurons form thre distinct populations in the MRN.

@@ -3,9 +3,13 @@
 :END:
 #+title: serotonin-and-resilience
 
-Consider this structure: in this blog post we focus on the Deakin/Graeff hypothesis, pointing out its various contradictions with other literature
-Then we discuss 5HTTLPR in a different blog post, also exploring cognitive flexibility, coping strategies, and interaction with either theory
-In a later blog post, maybe we look at whether MRN/DRN are aversive or rewarding
+Consider this structure:
+ - in this blog post we focus on the Deakin/Graeff hypothesis, pointing out its various contradictions with other literature
+ - Then we discuss 5HTTLPR in a different blog post, also exploring cognitive flexibility, coping strategies, and interaction with either theory
+ - In a later blog post, maybe we look at whether MRN/DRN are aversive or rewarding, how this relates to uncertainty signaling, the excitement of gambling
+ - and maybe next, about the DMN, attention, hallucinogens, GABAergic control of recurrent activity and SST neurons: mindfulness and being present
+ - 5HT as stimulating introspection, reevaluation, reconciliation of conflicting info?
+
 
 This proved to be the hardest post yet to write.
 Initially I set out with the idea of exploring the role of the median raphe nucleus in resilience to stress, but the more I looked the more conflicting experiments I found.
@@ -89,7 +93,7 @@ another contradiction: the graeff-deakin hypothesis suggests ([[id:be5432d2-eb14
  
 another contradiction: [[id:a69897af-aa62-4623-8e41-1b3810e14c54][kawai-median-2022]] claims it found that MRN stimulation was aversive, while [[id:2a919a4c-dc05-4280-9580-d4cae240d968][ahmadlou-subcortical-2025]] found that SERT or VGLUT neuron activation is reinforcing .
  Is it possible this could be due to differences in the strength of the stimulation?
-another contradiction: [[id:a6d7ea45-926f-4729-a220-2d58533db6c7][liu-neural-2024]] states that 5HT2Cs promote memory formation in hippocampus - consistent with the idea of 1A/2C opponency, but inconsistent with MRN role from deakin/graeff hypothesis, [[id:15b250f3-8ef4-4eae-9c7c-250aa9656f67][busceti-5HT2C-2015]] finds that chronic stimulation impairs memory
+another contradiction: [[id:a6d7ea45-926f-4729-a220-2d58533db6c7][liu-neural-2024]] states that 5HT2Cs promote memory formation in hippocampus - consistent with the idea of 1A/2C opponency, but inconsistent with MRN role from deakin/graeff hypothesis, [[id:15b250f3-8ef4-4eae-9c7c-250aa9656f67][busceti-5HT2C-2015]] finds that chronic stimulation impairs memory.
 another contradiction: 1a and 2c serotonin receptors are expressed in the same tissue, and so are targetet by the same inputs, but one is associated with relief from chronic stress and the other with its onset. Likewise 1a associated with LTD, but 4 would be co-activated leading to LTP. It probably depends on which particular layer a fiber innervates
 another contradiction: since serotoninergic neurons co-release glutamate and serotonin, is the net effect of MRN on 5HT1A indeed inhibitory? It depends on so many different factors, including glutamatergic receptor expression
 

@@ -3,6 +3,8 @@
 :END:
 #+title: kawai-median-2022
 
+https://www.nature.com/articles/s41467-022-35346-7
+
 Kawai et al. demonstrate that DRN and MRN neurons process reward in opposite ways.
 
 They cite [[id:820bb716-39c0-4199-8e56-c24592a7ec89][nagai-role-2020]], [[id:7b4ec44a-ca67-4a86-ad6b-3ea1f28ad464][liu-dorsal-2014]] for the claim that DRN stimulation is rewarding.

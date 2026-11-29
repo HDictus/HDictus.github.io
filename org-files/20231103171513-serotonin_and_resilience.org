@@ -3,6 +3,59 @@
 :END:
 #+title: serotonin-and-resilience
 
+Consider this structure: in this blog post we focus on the Deakin/Graeff hypothesis, pointing out its various contradictions with other literature
+Then we discuss 5HTTLPR in a different blog post, also exploring cognitive flexibility, coping strategies, and interaction with either theory
+In a later blog post, maybe we look at whether MRN/DRN are aversive or rewarding
+
+This proved to be the hardest post yet to write.
+Initially I set out with the idea of exploring the role of the median raphe nucleus in resilience to stress, but the more I looked the more conflicting experiments I found.
+As I was drawn deeper into the literature, away from the nuclei of supportive literature that forms around individual theories, I found more and more confusing, conflicting, information not just about the MRN but the DRN as well.
+I wanted to talk about the Deakin/Graeff hypothesis, but in light of all this it seems like no existing hypothesis is any real guide.
+
+The noise of conflicting evidence is overwhelming and I cannot put it all together coherently.
+As Kahnemann points out in thinking fast and slow, the more facts you have, the harder it is to tell a good story about them.
+Unfortunately, like all authors on this topic I am forced to focus on a few aspects to the exclusion of others in order to write (or think) anything intelligible.
+All the beautifully bewildering contradictions have to be reduced to side-bar comments or a bulleted list at the end of the story.
+
+* resilience
+
+* deakin-graeff hypothesis
+
+* link to cognitive flexibility
+resilience, coping strategies, finding another way
+
+* 
+
+* Hippocampal 5HT1A
+ - auto-inhibition
+ - Reduces LTP - impairs navigation, but promotes synaptogenesis
+ - deakin/graeff
+ - mrn input also disrupts theta rhythms
+
+* Hippocampal 5HT2C
+ - 
+
+* [[id:9913a045-d0bc-4daa-9105-7cb560910ed0][5HTTLPR]]
+ 
+* coping strategies
+[[id:6b81593a-8efb-43e2-a415-e4bfa84c0635][puglisi-allegra-2014]]
+
+In the 1997 textbook "Affective Neuroscience", Jaak Panksepp describes the state of neuropharmacology as "an embarassment of emprirical riches".
+He meant that we have a vast amount of observational data, but no coherent way to put it together into a whole that makes sense.
+This description seems to have become more true with the passage of time.
+We still have no way to coherently integrate these different findings.
+
+I am inclined, of course, to assert that simulation should fill this role, but I find it hard to see at the moment how that would be possible.
+It seems to me that simulation is the only way that all this complexity can be written down coherently and the observable consequences of their interactions determined.
+However, the expertise needed to program even a small part of such a simulation is immense, and then greater expertise is needed to make these different parts work together.
+That is before we even get into performance issues - if we want to interrelate all this complex neuropharmacology we need to simulate biochemistry, if we want to relate this to behavior and learning, we need to simulate behavior on long timescales.
+It is too computationally expensive to do both at once, so we must somehow simulate the biochemistry, determine the neurological effects, and then simulate those effects in models of behavior and learning.
+Behavior affects biochemistry too, so we somehow need to close that loop.
+Computational neuroscientists are exploring ways to do this, but there is so much to do, and it can only really work through an immense collaborative effort on the scale of another human brain project.
+
+
+
+
 
 Some people have an easier time dealing with stress than others, and some bounce back more quickly.
 We call this resilience, and researchers are eager to find out how it works so that we can help people be more resilient.
@@ -27,9 +80,22 @@ The way this is proposed to work is this: during prolonged stress, the MRN relea
 This serotonin activates [[id:3d7e2dad-658c-4bc2-b6f6-7fde80d1c544][5HT1A]] receptors in the hippocampus which block the formation of memories by inhibiting synaptic plasticity.
 
 
-first contradiction: some studies show 5HT1A enhances plasticity in hippocampus, which was also proposed as a mechanism of resilience
+first contradiction: some studies show 5HT1A enhances plasticity in hippocampus, which was also proposed as a mechanism of resilience; this is in contrast to that proposed by  [[id:be5432d2-eb14-40a7-9650-9eac3a900fd6][graeff-role-1996]] 
+another contradiction: [[id:a69897af-aa62-4623-8e41-1b3810e14c54][kawai-median-2022]] cites studies which suggest DRN stimulation is rewarding, and themsleves report results suggesting the MRN stimulation is aversive, co-incident with pain, and anticorrelated with reward. The latter could be consistent with the deakin/graeff hypothesis, but the fact that it is in and of itself aversive is contradictory to the idea that it provides relief from traumatic memories: that is, unless the similarity of mechanisms for aversion and for traumatic memory prevention leads to aversive behavior - the de-linking of co-activated synapses
+another contradiction: the graeff-deakin hypothesis suggests ([[id:be5432d2-eb14-40a7-9650-9eac3a900fd6][graeff-role-1996]]) that he DRN-amygdala pathway promotes learned escape behaviors by promoting fear - while [[id:0ca51e9e-2729-4ee7-8488-9dd89ff2d651][learned-helplessness-insights-from-neuroscience]] argues that this pathway inhibits escape by potentiating fear
+ Similarly, the silencing of the DRN when a task is controllable - when avoidance learning will take place, is inconsistent with the deakin/graeff hypothesis
+ One way to resolve the conflict is to conclude that we are talking about different subregions of the DRN - as [[id:664af7d8-098b-4106-ae65-a58dcf4db40d][paul-functional-2013]] proposes, parts of the DRN take roles assigned to the MRN
+ But this doesn't fully resolve it - as paul's formulation predicts that the activity of the DRN subregion is protecive against stress, while the learned helplessness theory suggests it causes harm
+ 
+another contradiction: [[id:a69897af-aa62-4623-8e41-1b3810e14c54][kawai-median-2022]] claims it found that MRN stimulation was aversive, while [[id:2a919a4c-dc05-4280-9580-d4cae240d968][ahmadlou-subcortical-2025]] found that SERT or VGLUT neuron activation is reinforcing .
+ Is it possible this could be due to differences in the strength of the stimulation?
+another contradiction: [[id:a6d7ea45-926f-4729-a220-2d58533db6c7][liu-neural-2024]] states that 5HT2Cs promote memory formation in hippocampus - consistent with the idea of 1A/2C opponency, but inconsistent with MRN role from deakin/graeff hypothesis, [[id:15b250f3-8ef4-4eae-9c7c-250aa9656f67][busceti-5HT2C-2015]] finds that chronic stimulation impairs memory
+another contradiction: 1a and 2c serotonin receptors are expressed in the same tissue, and so are targetet by the same inputs, but one is associated with relief from chronic stress and the other with its onset. Likewise 1a associated with LTD, but 4 would be co-activated leading to LTP. It probably depends on which particular layer a fiber innervates
+another contradiction: since serotoninergic neurons co-release glutamate and serotonin, is the net effect of MRN on 5HT1A indeed inhibitory? It depends on so many different factors, including glutamatergic receptor expression
 
-
+There is a lack of concreteness -a given finding, in isolation, can be interpereted in completely opposite ways.
+A way of incorporating all of the constraining evidence is needed, and simulation offers that.
+But acutally incorporating all that is not presently realistic. Unfair, isn't it?
 
 
 
@@ -67,19 +133,13 @@ see: [[id:1d3f59ef-0400-46c0-bafb-b67c0fa0e463][paul-deakin-2014]]
 
 persistence and switching
 [[id:2a919a4c-dc05-4280-9580-d4cae240d968][ahmadlou-subcortical-2025]]
-
+[[id:102fcca0-1caf-4f34-9b4e-25f0e67e6343][paquelet-single-cell-2022]]
 
 PTSD 
 
 
 
 
-
-paul-vincent strong's work, perhaps more relevant to learning or helplessness?
-(The Role of Central 5-HT2C Receptors in Stress-Induced Anxiety and the Anxiolytic Effects of Exercise
-
-
-https://www.ibroneuroscience.org/article/S0306-4522(11)01126-2/abstract
 
 
 
@@ -89,12 +149,8 @@ IMPORTANT:
 https://www.nature.com/articles/d41586-025-00383-x
 
 
-https://www.sciencedirect.com/science/article/pii/S2213231723004068
+Try to find more basic research on 5ht1a function in hippocampus: look at claude's sources and references in [[id:f71e5eae-e3b3-46e1-bc3b-36acae8fd803][pereira-both-2019]]
 
-https://www.cell.com/neuron/fulltext/S0896-6273(14)00955-6
-
-
-https://link.springer.com/chapter/10.1007/978-1-4614-4048-2_4
 https://www.cell.com/neuron/fulltext/S0896-6273(22)00456-1?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0896627322004561%3Fshowall%3Dtrue
 
 Serotonin as an acceptance molecule.
@@ -119,11 +175,35 @@ I'll instead propose the idea of MRN and DRN both promoting differnet aspects of
 ** 5HT1A and acceptance: graeff/deakin hypothesis ([[id:1d3f59ef-0400-46c0-bafb-b67c0fa0e463][paul-deakin-2014]], [[id:52e8b7d2-e2af-4029-8325-7cb5dcc401d9][johnston-failure-2015]], [[id:be5432d2-eb14-40a7-9650-9eac3a900fd6][graeff-role-1996]], [[id:ed91a96d-07bf-4d39-8ff4-35d8c33a8795][deakin-5ht-1991]], [[id:664af7d8-098b-4106-ae65-a58dcf4db40d][paul-functional-2013]], [[id:f71e5eae-e3b3-46e1-bc3b-36acae8fd803][pereira-both-2019]], [[id:d3865a7e-db2d-4709-9135-347d4e8edeba][oglodek-changes-2022]])
 *** contraindications: synaptogenesis from [[id:167fae2c-3d7a-4999-8466-9839da0ef11a][krystal-noradrenergic-2009]], [[id:a69897af-aa62-4623-8e41-1b3810e14c54][kawai-median-2022]], [[id:820bb716-39c0-4199-8e56-c24592a7ec89][nagai-role-2020]], [[id:7b4ec44a-ca67-4a86-ad6b-3ea1f28ad464][liu-dorsal-2014]]
 ** perseverance, flexibility, resilience
+** novelty and surprise?
+Consider: serotonin as signaling valence uncertainty
+DA + 5HT triggers movement
+but 5HT without DA leads to paralysis
 
+Perhaps serotonin signals uncertainty in general.
+This may explain both the novelty-seeking, cognitive-flexibility-promoting effects and fear-amplifying, paralyzing effects
 
 * outline
 ** DRN and resilience: the stress effects of 5HT2Crs
 ** MRN and resilience: the deakin-graeff hypohthesis
-** oogledek: stress and serotonin depletion
-** 
+
 ** a variety of caveats
+
+
+* but, therefore
+
+People vary a great deal in terms of how well they handle stress.
+But we don't really understand what drives these differences.
+Therefore a lot of studies have been conducted looking at past history and genetics to explain this.
+
+It seems, from the research so far, that genetics and history interact to influence resilience.
+But this only explains a small fraction of the variation.
+It may have a lot to do with the specific details of the stressor, and things that are hard to measure such as how the stressor experienced later in life relates to the early life stresses.
+
+One of the genes most often implicated is that for the serotonin transporter gene (or was it reuptake gene ? the same protein targeted by SSRIs?).
+Together with the efficacy of serotoninergic drugs for stress-related disorders, it is firmly believed that serotonin plays a major role in thingy.
+But we do not know what this role is; we have no conclusive proof.
+One hypothesis was suggested in 1993: the deakin-graeff hypothesis.
+But its success has been limited; it continues to drive some research but it has not yet provided any medically useful insights.
+
+The deakin-graeff hypothesis states that 

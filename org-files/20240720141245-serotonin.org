@@ -4,3 +4,17 @@
 #+title: serotonin
 
 A neurotransmitter involved in just about every mental process.
+
+It is also important in the digestive system and for blood clotting.
+95% of serotonin in the body is stored outside the brain, mosly in where it is protected from being metabolized.
+[[https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2885.2008.00944.x][source]]
+
+The typical effect on the digestive system is to speed up digestion.
+In the blood, it typically promotes vasoconstriction and clotting, but in some vessels it leads to vasodilation.
+5HT3 receptors are also involved in vomiting - this may be related to the nausea that sometimes accompanies serotoninergic drugs.
+
+Directly through the transporter protein, it also seems to stimulate the growth of smooth muscle on arteries.
+
+It is metabolized by [[id:c3afa925-6143-469c-8108-e62b0a528a89][MAO]] into [[id:2a776aae-57b3-4eea-a025-1b844dfda1e6][5HIAA]], but some of it is converted to [[id:43576525-e627-4c90-aa74-4e401c0e41e3][melatonin]] which may explain its relevance to sleep.
+
+

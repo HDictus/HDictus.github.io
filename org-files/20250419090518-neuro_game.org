@@ -33,4 +33,5 @@ The agent navigates an environment in which there is food, and hazards.
 The geometry, food, and hazards are randomly generated and the density of them all increases over time.
 The goal is to survive as long as possible, accumulating maximum possible biomass.
 
-
+note: generate generous food near hazards
+allow plasticity to learn the layout of particular 'mazes' to navigate quickly?

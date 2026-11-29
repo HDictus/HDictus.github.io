@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       b75468a5-4bb8-4c90-b342-86016eb4f827
+:END:
+#+title: bed-nucleus-of-the-stria-terminalis
+
+A midbrain region involved in stress and anxiety, among other things.

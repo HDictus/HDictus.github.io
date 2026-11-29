@@ -1,0 +1,29 @@
+:PROPERTIES:
+:ID:       e9c52257-efcf-4a1a-85b8-11855b4e1b8a
+:END:
+#+title: cohen-metabolic-2026
+
+Cohen et al. seek to reframe dopaminergic and opiod function in terms of energy metabolism.
+The view of dopamine as signaling or driving wanting and anticipation, and opiods as being responsible for liking, is challenged by a variety of papers implicating them in aversive signals (such as stress) as well.
+(see, for example, https://www.cell.com/trends/neurosciences/fulltext/S0166-2236(24)00198-X, https://www.scopus.com/pages/publications/84936889421)
+
+Cohen et al. aim to reconcile this by framing dopamine as upregulating, and opiods as downregulating, metabolism and energy expenditure.
+Key evidence that this lens makes sense of is the varied physiological effects of dopamine and opoids, such as increasing digestion and immune function.
+(dopamine stimulates norepinephrine release as well, which recruits cells to wounds and infections).
+
+Dopaminergic neurons in VTA project to various brain regions associated with viscreomotor control and [[id:64f34170-9e62-4d76-930d-71dc9c86ee78][allostasis]].
+Opoids inhibit [[id:634f0acf-5b59-4caf-a0b3-71f1061c3d71][cAMP]], thereby reducing metabolic activity.
+They also inhibit anger, fear, and pain.
+
+
+They posit that it is the improved metabolic regulation that is reinforcing.
+The fearful stimulus that produces running-away behavior through dopaminergic activation is not rienforced - it is not sought out.
+Rather the running away behavior that prevents anticipated pain is what is reinforced.
+
+Behavioral learning hereby becomes an extension of allostatic behavior: To improve glucose regulation, the brain may release insulin and ifthis is successful, this behavior is reinforced.
+They call this Allostasis-driven learning.
+
+In this scheme, homeostasis corresponds to model-free learning and allostases to model-based
+
+(One point that I think contradicts this: the release of endorphins during exercise and how this helps you to keep going)
+

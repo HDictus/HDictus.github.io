@@ -1,0 +1,30 @@
+:PROPERTIES:
+:ID:       19f27202-2c87-4fae-a3c6-b190be290f2f
+:END:
+#+title: bramson-anxious-2023
+
+https://www.nature.com/articles/s41467-023-40666-3
+
+Bramson et al. discuss the role of the [[id:d90038f3-5cfa-4c5b-ab94-f3350b14efe6][lateral-frontopolar-cortex]] in overriding fear avoidance.
+They suggest that this role is part of why translating emotion research from animal models to humans is difficult, as lfpl has no homologue in rodents or primates (21-23)
+Its recruitment in controlling emotional behavior is predictive of resilience and inversely correlated wiht emotional disorders (9 and 26).
+
+They had anxious and average participants perform an emotional control challenge, and found that anxious individuals recruited FPl less, and dlPFC and ACC more.
+They had to either approach happy faces and avoid angry ones, or the opposite.
+Task performance was similar between groups. (doesn't this undermine their argument that a lack of emotional control limits recovery? no, it doesn't, because that argument does not require anxious individuals to have worse emotional control per se.)
+
+They next quantified the strength of projections from amgdala to frontal cortex (using structural data, I assume).
+Anxious individuals had stronger amygdalofugal projections.
+Secondly, this was constrained to FPl (how can they be sure, check methods?).
+Thirdly, in the non-anxious group amygdalofugal projection strength was positively correlated with the difference between the happy approach and angry approach versions of the task.
+In the anxious group no strong relationship was observed.
+
+
+
+It seems to me they ran many statistical tests, and reported their outcomes without a multiple-comparisons correction.
+Most of their results require replication.
+
+
+The opening statement of the abstract, that avoidant behavior in anxious individuals perpetuates the anxiety by limiting exposure that could reduce it, depends on whether the circumstances call for exposure.
+Then again, if they do indeed have something to be afraid of, it isn't disordered behavior
+

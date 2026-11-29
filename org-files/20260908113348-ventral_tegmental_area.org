@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       b46cbf57-dfe1-4703-83a9-9d7afaee7cbd
+:END:
+#+title: ventral-tegmental-area
+
+A midbrain region associated with reward and anticipation.
+Dopaminergic neurons here are thought to signal a reward-prediction error (see https://www.tandfonline.com/doi/full/10.31887/DCNS.2016.18.1/wschultz)

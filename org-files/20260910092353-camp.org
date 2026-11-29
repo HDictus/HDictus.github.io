@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       634f0acf-5b59-4caf-a0b3-71f1061c3d71
+:END:
+#+title: cAMP
+cyclic AMP
+Activates [[id:f6fef28c-1bd7-4947-8a25-e05db9d95351][PKA]]

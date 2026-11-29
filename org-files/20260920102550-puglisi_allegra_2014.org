@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID:       6b81593a-8efb-43e2-a415-e4bfa84c0635
+:END:
+#+title: puglisi-allegra-2014
+
+
+https://www.sciencedirect.com/science/article/pii/S0166432814005087?casa_token=9_LMCW_C0CMAAAAA:1yJRvLqCSDRR2G9qAIRfkrq2tZMEUGBItu7DflGCI6XYRekqLjMbOX6L8IyiknEHZia-4Qs_fA#bib0095
+
+Two main forms of coping are active (addressing the stressor) and passive (managing the emotional/physiological consequences of the stressor).
+Different animals exhibit different preferences for one or the other, influenced in part by past history.
+However, adaptive coping is considered best, as the former works best for controllable and the latter uncontrollable stressors.
+
+They describe the mismatch view of psychological disease, where stress response becomes pathological when it does not match the current environment.
+Consider, slamming your head against an unsolvable problem to the point of exhaustion, or feeling paralyzed in the face of perfectly solvable problems.
+In this sense, a sudden change in stressor environments is the danger.
+
+They go on to show that relationships between serotoninergic function and stress coping strategies are present across many different animals.
+

@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       d90038f3-5cfa-4c5b-ab94-f3350b14efe6
+:END:
+#+title: lateral-frontopolar-cortex
+
+A part of the frontal pole (anterior PFC it seems?) particularly involved in emotional control.
+
+(see https://pmc.ncbi.nlm.nih.gov/articles/PMC7117901/)

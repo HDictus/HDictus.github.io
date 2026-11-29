@@ -13,7 +13,7 @@ In this summay I'm focusing on serotonin, as that is the part relevant to what I
 
 It seems that noradrenaline, and interactions of noradrenaline with NPY, 5HT and DA are the most central mechanisms for PTSD.
 
-Serotonin is implicated in that m-CPP transiently evokes PTSD-like symptoms in PTSD patients, but not other psychiatric conditions.
+Serotonin is implicated in that [[id:2028f063-d982-4079-85c1-99226fd10845][m-CPP]] transiently evokes PTSD-like symptoms in PTSD patients, but not other psychiatric conditions.
 Additionally, SSRIs are effective for PTSD.
 
 As for the mechanisms, 5HT1A receptors are implicated.

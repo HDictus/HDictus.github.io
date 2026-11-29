@@ -1,0 +1,44 @@
+:PROPERTIES:
+:ID:       102fcca0-1caf-4f34-9b4e-25f0e67e6343
+:END:
+#+title: paquelet-single-cell-2022
+https://www.cell.com/neuron/fulltext/S0896-6273(22)00456-1?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0896627322004561%3Fshowall%3Dtrue
+
+
+Paquelet et al. analyzed the activity of [[id:22bdad1e-c531-47f7-a7fe-41c2735fa34f][serotonin]]ergic neurons in the DRN during emotionally salient behaviors to explore the circumstances under which different neurons are activate.
+
+There are various citations that would make for good further reading.
+
+DRN activity is highly correlated, so they analyzed the activity of ensembles rather than single neurons.
+
+Overall activity increased with sucrose anticipation and consumption.
+Most but not all ensembles responsive to sucrose desensitized with successive licks.
+
+Most DRN neurons responded to both quinine and sucrose, while small groups were responsive to only one.
+
+There was little, but some (16%), modulation of activity by valence-neutral sounds.
+
+Similarly, a substantial fraction (45%) responded to foot shock, most (46%) adapted to successive shocks.
+
+In the elevated T-maze, DRN neurons were more active during exposed exploration than in safety.
+The degree of this recruitment was negatively correlated with the occurence of exploration-related behaviors.
+Paquelet et al. interperet this as the DRN being more active in animals more fearful of exploration.
+However, the nature of these behaviors (peeking, etc.) reflects, to me, caution, so an alternative explanation is precisely the opposite: the mice displayed fewer of these behaviors because they explored incautiously.
+That being said, their interperetation is probably more likely, as they saw the mouse behavior and would likely have noticed if there was incautious exploration.
+
+
+(See more links between T-maze and serotonin in their citations)
+
+Likewise, DRN was strongly recruited during first social interaction and face-sniffing.
+Recruitment was much weaker in subsequent interactions with a younger male.
+
+For value-neutral objects, recruitment was much weaker and non-adapting.
+
+
+relationships between different kinds of selectivity were mostly non-significant.
+The exception was an inverse correlation between sucrose and foot-shock selectivity, which was significant after a four-fold bonferroni correction.
+However, I am not sure the correction was used correctly in this case.
+
+They used viral traces to repeat their experiments with neurons projecting to [[id:b46cbf57-dfe1-4703-83a9-9d7afaee7cbd][ventral-tegmental-area]] and [[id:b75468a5-4bb8-4c90-b342-86016eb4f827][bed-nucleus-of-the-stria-terminalis]] .
+Selectivity was mixed in both groups, but sucrose selectivity was more prominent in the former, and footshock, exploration, first social interaction, in the latter.
+

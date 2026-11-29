@@ -4,6 +4,15 @@
 #+title: oglodek-changes-2022
 https://www.mdpi.com/1660-4601/19/24/16517
 
+I'm not sure how seriously to take this article. following its citations, it was not immediately clear that they contained what the sentence says the do - they may, but requires some digging.
+The journal itself doesn't seem to be a neurosceince journal at all, which is a massive red flag.
+The journal was delisted by scopus: https://retractionwatch.com/2024/01/02/exclusive-mdpi-journal-undergoing-reevaluation-at-scopus-indexing-on-hold/
+So, best not to trust this
+
+Citation 34, mentioned as discussing the role of 5ht2 receptors activated by DRN  in stress, makes no mention at all of serotonin
+citation 33 does mention this to frame its experiment, but does not actually make the claim itself or present evidence for it
+
+
 This study assessed cortisol, tryptophan and serotonin levels in subjects
 
 serotonin was reduced, and cortisol elevated in stress-susceptible groups.

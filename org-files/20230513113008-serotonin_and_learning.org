@@ -65,7 +65,7 @@ If you apply the same rule in simulations it [[https://www.cell.com/cell-reports
 Although the idea of serotonin as a passivity signal dovetails nicely with what we have learned so far about [[id:94ac0879-77e6-4b0a-be68-7b0c9de848a6][learned-helplessness]], recent work suggests a more nuanced role for serotonin in learning.
 [[id:9f3f755b-5764-41ea-a709-44e2f51e1ad4][Serotonin sometimes reinforces the effects of dopamine rather than opposing them.]]
 Rather than simply signaling bad outcomes, serotonin-emitting neurons in the DRN respond [[id:9801d89b-3de0-4d60-b2f8-b0d9b26957d0][both when things go worse than expected, and when things go better than expected]].
-This emerging perspective places serotonin as a key molecule for signaling surprise and uncertainty.
+This suggests serotonin as a key molecule for signaling surprise and uncertainty.
 This explains how serotonin influences the ability to un-learn (if things aren't as you expect, forget what you think you know), as well as anxiety and hesitancy (in which uncertainty is an important factor).
 
 
@@ -95,7 +95,7 @@ If the action of serotonin both generates and alleviates depression, it would be
 I was always reccomended to maintain my dosage, /especially/ during high-risk periods.
 Indeed, I've found research suggesting SSRIs promote resilience, and been unable to find any suggesting they undermine it.
 Again, I would like to emphasize that SSRIs do work, we just don't understand why.
-When it comes to matters of medicine, listen to your doctor rather than the still-germinating speculations of theoretical neuroscientists.
+When it comes to matters of medicine, listen to your doctor rather than the still-germinating speculations.
 
 As I've hinted already, not all studies are consistent with the idea of serotonin as an un-learning chemical.
 

@@ -1,0 +1,30 @@
+:PROPERTIES:
+:ID:       9913a045-d0bc-4daa-9105-7cb560910ed0
+:END:
+#+title: 5HTTLPR
+
+A repeat section in the SERT gene, mutations of which have been studied as influencing stress response.
+
+https://www.nature.com/articles/s41380-021-01047-8
+the short variant of the allele (which produces less SERT) has been associated with reduced resilience, but also with increased responsiveness to positive experiences.
+This has been extensively studied, and while there are supportive meta analyses, some replication efforts show no effect.
+Could this have been some sort of hype?
+Is there publication bias? Can't we correct for it?
+Like all gene association studies, the effects are very weak
+
+The association of any particular gene variant with depression is still controversial https://pmc.ncbi.nlm.nih.gov/articles/PMC6548317/.
+It may be that the short allele, in increasing sensitivity to both positive and negative events has a net neutral effect on depression.
+
+
+The idea that a gene which produces less SERT, thereby leaving serotonin in the synaptic cleft for longer, is associated with lower resilience seems to contradict the fact that SSRIs improve resilience.
+However, it is fully consistent with the observation that SSRIs enhance plasticity ([[id:aab01968-25fd-4714-8016-682095ad0f43][serotonin-specifically-influences-unlearning]]).
+Maybe the longer-term effects of SSRIs promote resilience, and the immediate effects on serotonin are not actually the therapeutic element.
+
+
+How can I assemble the evidence relating to all this into a cohesive model?
+We should choose a starting position, develop a model on its basis, and then identify its limitations with conflicting validations.
+Starting from the learned helplessness model + un-learning through 5HT2CRs as mechanism, and a bayesian controllability model
+( Percept + controllability ) -> motor output
+Including 5HT1A autoreceptors, densensitization, and slow homeostatic plasticity
+
+Then, explaining other results likely requires the inclusion of MRN, eventually incluson of DMN.

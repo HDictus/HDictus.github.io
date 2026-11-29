@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       64f34170-9e62-4d76-930d-71dc9c86ee78
+:END:
+#+title: allostasis
+
+The process by which the body anticipates future physiological needs and adapts to them

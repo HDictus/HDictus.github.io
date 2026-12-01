@@ -4,7 +4,7 @@
 #+title: homepage
 Hey there,
 
-I'm a doctoral student in neuroscience at the EPFL in Lausanne.
+I am a computational neuroscientist, having recently obtained my PhD in neuroscience from the EPFL (open to work btw).
 I'll be using this space to write about a variety of topics to practice my writing in a low-pressure environment.
 Before I was a doctoral student I worked as a programmer for a few years, and I made a lot of progress as a programmer by coding in my spare time without expectations or time pressure.
 I'm hoping a blog can lead to the same advances in my writing skills.
@@ -19,8 +19,7 @@ In order to keep this feeling like play rather than work I will shy away from my
 Instead, I'll branch out into other areas.
 
 I really value simplicity and accessibility in other people's scientific writing, and want to develop that myself.
-As an excercise in that I'll be aiming for a lay audience with these topics.
-That's going to be a real challenge, but I do believe that each of these topics is understandable without a university degree.
+As an excercise in that I'll be aiming for a broad audience with these topics.
 If you're willing to read that hodgepodge of various content, thanks so much!
 Since feedback is important to improve please leave me short reviews of the entries, what you liked, what I could improve, including which specific phrases are not clear or have a poor choice of words.
 
